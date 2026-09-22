@@ -101,15 +101,8 @@ Java Full-Stack Development
 
 ---
 
-## 📊 GitHub Stats
 
-<div align="center">
 
-![Sasivarman's GitHub stats](https://github-readme-stats.vercel.app/api?username=sasivarman&show_icons=true&theme=dark)
-
-</div>
-
----
 
 <div align="center">
 
