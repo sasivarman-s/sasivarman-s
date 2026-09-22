@@ -108,6 +108,5 @@ Java Full-Stack Development
 
 ### 💡 "Code is not just about solving problems; it's about creating possibilities!"
 
-*Last updated: September 2026*
 
 </div>
