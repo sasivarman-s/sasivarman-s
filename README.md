@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<a href="https://sasivarman-portfolio.vercel.app/">
+<a href="https://sasivarman.vercel.app/">
 <img src="https://img.shields.io/badge/🚀%20Visit%20My%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
 </a>
 
