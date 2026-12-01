@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Sasivarman!
 
-### 💻 Java Full-Stack Developer in Progress | 🎓 CSE Student
+### 💻 Full-Stack Developer in Progress | 🎓 CSE Student
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Aspiring+Java+Full-Stack+Developer;Frontend+%7C+React.js+Enthusiast;Learning+Java+%26+Spring+Boot;Building+Projects+%26+Learning+Every+Day!" alt="Typing SVG">
 
@@ -37,9 +37,9 @@
 ## 👨‍💻 About Me
 
 - 🎓 2nd Year **B.E. Computer Science & Engineering** student
-- 💻 Aspiring **Java Full-Stack Developer**
+- 💻 Aspiring **Full-Stack Developer**
 - 🎨 Interested in **Frontend Development & React.js**
-- ☕ Currently learning **Java & Spring Boot**
+- ☕ Currently learning **Mern**
 - 🧠 Passionate about learning new technologies
 - 🏗️ Interested in building real-world projects
 - 🤝 Interested in team projects and collaborative development
