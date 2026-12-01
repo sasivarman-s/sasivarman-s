@@ -4,7 +4,7 @@
 
 ### 💻 Full-Stack Developer in Progress | 🎓 CSE Student
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Aspiring+Full-Stack+Developer;Frontend+%7C+React.js+Enthusiast;Learning+Java+%26+Spring+Boot;Building+Projects+%26+Learning+Every+Day!" alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Aspiring+Full-Stack+Developer;Frontend+%7C+React.js+Enthusiast;Learning+JavaScript+%26+Mern+Stack;Building+Projects+%26+Learning+Every+Day!" alt="Typing SVG">
 
 </div>
 
